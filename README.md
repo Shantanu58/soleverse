@@ -80,7 +80,6 @@ Open **http://localhost:5173** 🎉
 | --- | --- |
 | `npm run dev` | Start the development server |
 | `npm run build` | Type-check and create a production build in `dist/` |
-| `npm run preview` | Preview the production build locally |
 | `npm run typecheck` | Run the TypeScript checker only |
 
 ---
@@ -137,13 +136,7 @@ soleverse/
 
 ---
 
-## 👨‍💻 Author
 
-**Shantanu Belsare** – Full Stack Developer (MERN, React, Node.js, Flutter)
-
-- 🐙 GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
-- 💼 LinkedIn: [your-profile](https://www.linkedin.com/in/YOUR-PROFILE)
-- 📧 Email: your-email@example.com
 
 ---
 
